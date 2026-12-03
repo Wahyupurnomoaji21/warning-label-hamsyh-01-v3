@@ -43,7 +43,7 @@ function gateProblems(label: string): string[] {
   if (label !== label.trim()) {
     problems.push("label has leading or trailing whitespace");
   }
-  if (label.includes("\n") || label.includes("\r")) {
+  if (label.includes("\n") || label.includes("\r") || label.includes("\t")) {
     problems.push("label must be a single line");
   }
   if (label.length > GATE.maxChars) {
